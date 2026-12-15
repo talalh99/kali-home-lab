@@ -42,6 +42,8 @@ It's also preparation: I'm targeting IT and cybersecurity student/co-op roles fo
 
 ## Writeups
 
+**Start here:** [Flagship writeup — From Attack to Alert: full lab, SOC analyst view](WRITEUP-full-lab-soc-analyst.md) (Dec 14, 2026) — isolated lab build + troubleshooting, recon, two root shells (vsftpd bind, Samba reverse), Wireshark detection with alert triage, IOCs, MITRE ATT&CK mapping, and containment.
+
 Each phase gets a writeup: Objective / Tools / Commands & steps / Key takeaway, with screenshots.
 
 - [Writeup #1 — Recon: First Nmap Scan of Metasploitable 2](writeups/01-recon-nmap-metasploitable.md) (Dec 14, 2026) — labnet online, ping 0% loss, `nmap -sV -sC` in 21.27s
