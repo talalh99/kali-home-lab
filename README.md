@@ -44,6 +44,8 @@ It's also preparation: I'm targeting IT and cybersecurity student/co-op roles fo
 
 Each phase gets a writeup: Objective / Tools / Commands & steps / Key takeaway, with screenshots.
 
+- [Writeup #1 — Recon: First Nmap Scan of Metasploitable 2](writeups/01-recon-nmap-metasploitable.md) (Dec 14, 2026) — labnet online, ping 0% loss, `nmap -sV -sC` in 21.27s
+
 ## Links
 
 - TryHackMe: [tryhackme.com/p/tt4lal](https://tryhackme.com/p/tt4lal)
