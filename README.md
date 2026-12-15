@@ -47,6 +47,7 @@ Each phase gets a writeup: Objective / Tools / Commands & steps / Key takeaway, 
 - [Writeup #1 — Recon: First Nmap Scan of Metasploitable 2](writeups/01-recon-nmap-metasploitable.md) (Dec 14, 2026) — labnet online, ping 0% loss, `nmap -sV -sC` in 21.27s
 - [Writeup #2 — Exploitation: vsftpd 2.3.4 Backdoor Root Shell](writeups/02-vsftpd-backdoor-root-shell.md) (Dec 14, 2026) — Metasploit `vsftpd_234_backdoor`, unauthenticated root shell (`uid=0`) on Metasploitable 2
 - [Writeup #3 — Exploitation: Samba Usermap Script Root Shell](writeups/03-samba-usermap-root-shell.md) (Dec 14, 2026) — Metasploit `multi/samba/usermap_script`, reverse shell to Kali, root (`uid=0`) again
+- [Writeup #4 — Detection (SOC View): Wireshark Capture of the Samba Exploit](writeups/04-detection-wireshark-samba.md) (Dec 14, 2026) — SMB negotiate/session setup on 139, then target connects out to Kali 4444; what a SOC would alert on
 
 ## Links
 
