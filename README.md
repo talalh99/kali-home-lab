@@ -1,5 +1,7 @@
 # Kali Linux Home Lab
 
+**Status: Completed Dec 14, 2026** — recon, two root exploits, and Wireshark detection/SOC analysis done; flagship writeup linked below.
+
 ## How I got here
 
 My path into IT and cybersecurity started at SAIT, where I completed a Software Development diploma (2023–2025). Software development taught me how systems are built — but it was my security class, **Software Security (ITSC 320)**, that changed my direction.
