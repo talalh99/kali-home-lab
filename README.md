@@ -45,6 +45,7 @@ It's also preparation: I'm targeting IT and cybersecurity student/co-op roles fo
 Each phase gets a writeup: Objective / Tools / Commands & steps / Key takeaway, with screenshots.
 
 - [Writeup #1 — Recon: First Nmap Scan of Metasploitable 2](writeups/01-recon-nmap-metasploitable.md) (Dec 14, 2026) — labnet online, ping 0% loss, `nmap -sV -sC` in 21.27s
+- [Writeup #2 — Exploitation: vsftpd 2.3.4 Backdoor Root Shell](writeups/02-vsftpd-backdoor-root-shell.md) (Dec 14, 2026) — Metasploit `vsftpd_234_backdoor`, unauthenticated root shell (`uid=0`) on Metasploitable 2
 
 ## Links
 
